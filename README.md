@@ -52,7 +52,7 @@ The report is in English. This documentation is in English as well, with a Frenc
 | `Obsolescence_Serveurs_Fictif.xlsx` | Source data (fictional) |
 | `serveurs_pro_theme.json` | Power BI theme |
 | `obso_projet.pdf` | Project presentation and report export |
-| `captures/` | Screenshots of the four pages |
+| `1.Résumé.png`, `2.Qualité_inventaire.png`, `3.planning_and_budget.png`, `4-projection.png` | Screenshots of the four pages |
 
 ## How to use
 
